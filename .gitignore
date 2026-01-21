@@ -1,0 +1,14 @@
+# IDE and Editor
+.vscode/sftp.json
+nbproject/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
